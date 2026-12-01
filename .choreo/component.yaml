@@ -1,0 +1,10 @@
+schemaVersion: "1.2"
+endpoints:
+  - name: column-limit-test
+    displayName: Column Limit Test
+    service:
+      basePath: /
+      port: 9090
+    type: REST
+    networkVisibilities:
+      - Public
